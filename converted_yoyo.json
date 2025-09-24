@@ -1,0 +1,1475 @@
+[
+  {
+    "id": "1080",
+    "name": "TV-1080资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.1080zyku.com",
+      "path": "/inc/api_mac10.php"
+    },
+    "status": true,
+    "logo": "https://api.1080zyku.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_1"
+  },
+  {
+    "id": "155",
+    "name": "AV-155资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://155api.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://155api.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_2"
+  },
+  {
+    "id": "360",
+    "name": "TV-360资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://360zy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://360zy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_3"
+  },
+  {
+    "id": "ck",
+    "name": "TV-CK资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://ckzy.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://ckzy.me/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_4"
+  },
+  {
+    "id": "u酷",
+    "name": "TV-U酷资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.ukuapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.ukuapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_5"
+  },
+  {
+    "id": "u酷",
+    "name": "TV-U酷资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.ukuapi88.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.ukuapi88.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_6"
+  },
+  {
+    "id": "ikun",
+    "name": "TV-ikun资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://ikunzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://ikunzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_7"
+  },
+  {
+    "id": "wujinapi无尽",
+    "name": "TV-wujinapi无尽",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.wujinapi.cc",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_8"
+  },
+  {
+    "id": "丫丫",
+    "name": "TV-丫丫点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.yayazy.net",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://cj.yayazy.net/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_9"
+  },
+  {
+    "id": "光速",
+    "name": "TV-光速资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.guangsuapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.guangsuapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_10"
+  },
+  {
+    "id": "卧龙",
+    "name": "TV-卧龙点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://collect.wolongzyw.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://collect.wolongzyw.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_11"
+  },
+  {
+    "id": "卧龙",
+    "name": "TV-卧龙资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://collect.wolongzy.cc",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_12"
+  },
+  {
+    "id": "卧龙",
+    "name": "TV-卧龙资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://wolongzyw.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://wolongzyw.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_13"
+  },
+  {
+    "id": "天涯",
+    "name": "TV-天涯资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://tyyszy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://tyyszy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_14"
+  },
+  {
+    "id": "如意",
+    "name": "TV-如意资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.rycjapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_15"
+  },
+  {
+    "id": "小猫咪",
+    "name": "TV-小猫咪资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://zy.xmm.hk",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://zy.xmm.hk/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_16"
+  },
+  {
+    "id": "新浪",
+    "name": "TV-新浪点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.xinlangapi.com",
+      "path": "/xinlangapi.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.xinlangapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_17"
+  },
+  {
+    "id": "无尽",
+    "name": "TV-无尽资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.wujinapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_18"
+  },
+  {
+    "id": "无尽",
+    "name": "TV-无尽资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.wujinapi.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_19"
+  },
+  {
+    "id": "无尽",
+    "name": "TV-无尽资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.wujinapi.net",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_20"
+  },
+  {
+    "id": "旺旺短剧",
+    "name": "TV-旺旺短剧",
+    "nsfw": false,
+    "api": {
+      "root": "https://wwzy.tv",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://wwzy.tv/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_21"
+  },
+  {
+    "id": "旺旺",
+    "name": "TV-旺旺资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.wwzy.tv",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.wwzy.tv/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_22"
+  },
+  {
+    "id": "暴风",
+    "name": "TV-暴风资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://bfzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_23"
+  },
+  {
+    "id": "最大",
+    "name": "TV-最大点播",
+    "nsfw": false,
+    "api": {
+      "root": "http://zuidazy.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "http://zuidazy.me/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_24"
+  },
+  {
+    "id": "最大",
+    "name": "TV-最大资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.zuidapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.zuidapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_25"
+  },
+  {
+    "id": "樱花",
+    "name": "TV-樱花资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://m3u8.apiyhzy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_26"
+  },
+  {
+    "id": "步步高",
+    "name": "TV-步步高资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.yparse.com",
+      "path": "/api/json"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_27"
+  },
+  {
+    "id": "牛牛",
+    "name": "TV-牛牛点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.niuniuzy.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.niuniuzy.me/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_28"
+  },
+  {
+    "id": "电影天堂",
+    "name": "TV-电影天堂资源",
+    "nsfw": false,
+    "api": {
+      "root": "http://caiji.dyttzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "http://caiji.dyttzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_29"
+  },
+  {
+    "id": "百万",
+    "name": "AV-百万资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://api.bwzyz.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.bwzyz.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_30"
+  },
+  {
+    "id": "百度云",
+    "name": "TV-百度云资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.apibdzy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.apibdzy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_31"
+  },
+  {
+    "id": "神马云",
+    "name": "TV-神马云",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.1080zyku.com",
+      "path": "/inc/apijson.php/"
+    },
+    "status": true,
+    "logo": "https://api.1080zyku.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_32"
+  },
+  {
+    "id": "索尼",
+    "name": "TV-索尼资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://suoniapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_33"
+  },
+  {
+    "id": "红牛",
+    "name": "TV-红牛资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.hongniuzy2.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://www.hongniuzy2.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_34"
+  },
+  {
+    "id": "茅台",
+    "name": "TV-茅台资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://caiji.maotaizy.cc",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://caiji.maotaizy.cc/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_35"
+  },
+  {
+    "id": "虎牙",
+    "name": "TV-虎牙资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.huyaapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://www.huyaapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_36"
+  },
+  {
+    "id": "豆瓣",
+    "name": "TV-豆瓣资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://caiji.dbzy.tv",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://caiji.dbzy.tv/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_37"
+  },
+  {
+    "id": "豆瓣",
+    "name": "TV-豆瓣资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://dbzy.tv",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://dbzy.tv/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_38"
+  },
+  {
+    "id": "豪华",
+    "name": "TV-豪华资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://hhzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://hhzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_39"
+  },
+  {
+    "id": "速博",
+    "name": "TV-速博资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://subocaiji.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_40"
+  },
+  {
+    "id": "量子",
+    "name": "TV-量子资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.lziapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_41"
+  },
+  {
+    "id": "金鹰",
+    "name": "TV-金鹰点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://jinyingzy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://jinyingzy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_42"
+  },
+  {
+    "id": "金鹰",
+    "name": "TV-金鹰资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://jyzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://jyzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_43"
+  },
+  {
+    "id": "閃電",
+    "name": "TV-閃電资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://sdzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://sdzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_44"
+  },
+  {
+    "id": "非凡",
+    "name": "TV-非凡资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.ffzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://cj.ffzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_45"
+  },
+  {
+    "id": "飘零",
+    "name": "TV-飘零资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://p2100.net",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://p2100.net/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_46"
+  },
+  {
+    "id": "魔爪",
+    "name": "TV-魔爪资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://mozhuazy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://mozhuazy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_47"
+  },
+  {
+    "id": "魔都动漫",
+    "name": "TV-魔都动漫",
+    "nsfw": false,
+    "api": {
+      "root": "https://caiji.moduapi.cc",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://caiji.moduapi.cc/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_48"
+  },
+  {
+    "id": "魔都",
+    "name": "TV-魔都资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.mdzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://www.mdzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_49"
+  },
+  {
+    "id": "黑木耳",
+    "name": "TV-黑木耳",
+    "nsfw": false,
+    "api": {
+      "root": "https://json.heimuer.xyz",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://json.heimuer.xyz/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_50"
+  },
+  {
+    "id": "黑木耳",
+    "name": "TV-黑木耳点播",
+    "nsfw": false,
+    "api": {
+      "root": "https://json02.heimuer.xyz",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://json02.heimuer.xyz/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_51"
+  },
+  {
+    "id": "91麻豆",
+    "name": "AV-91麻豆",
+    "nsfw": true,
+    "api": {
+      "root": "https://91md.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://91md.me/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_52"
+  },
+  {
+    "id": "aivin",
+    "name": "AV-AIvin",
+    "nsfw": true,
+    "api": {
+      "root": "http://lbapiby.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_53"
+  },
+  {
+    "id": "jkun",
+    "name": "AV-JKUN资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://jkunzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://jkunzyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_54"
+  },
+  {
+    "id": "souav",
+    "name": "AV-souav资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://api.souavzy.vip",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.souavzy.vip/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_55"
+  },
+  {
+    "id": "乐播",
+    "name": "AV-乐播资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://lbapi9.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_56"
+  },
+  {
+    "id": "奥斯卡",
+    "name": "AV-奥斯卡资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://aosikazy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://aosikazy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_57"
+  },
+  {
+    "id": "奶香香",
+    "name": "AV-奶香香",
+    "nsfw": true,
+    "api": {
+      "root": "https://Naixxzy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://Naixxzy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_58"
+  },
+  {
+    "id": "森林",
+    "name": "AV-森林资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://slapibf.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://slapibf.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_59"
+  },
+  {
+    "id": "淫水机",
+    "name": "AV-淫水机资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.xrbsp.com",
+      "path": "/api/json.php"
+    },
+    "status": true,
+    "logo": "https://www.xrbsp.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_60"
+  },
+  {
+    "id": "玉兔",
+    "name": "AV-玉兔资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://apiyutu.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://apiyutu.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_61"
+  },
+  {
+    "id": "番号",
+    "name": "AV-番号资源",
+    "nsfw": true,
+    "api": {
+      "root": "http://fhapi9.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_62"
+  },
+  {
+    "id": "白嫖",
+    "name": "AV-白嫖资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.kxgav.com",
+      "path": "/api/json.php"
+    },
+    "status": true,
+    "logo": "https://www.kxgav.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_63"
+  },
+  {
+    "id": "精品",
+    "name": "AV-精品资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.jingpinx.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://www.jingpinx.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_64"
+  },
+  {
+    "id": "美少女",
+    "name": "AV-美少女资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.msnii.com",
+      "path": "/api/json.php"
+    },
+    "status": true,
+    "logo": "https://www.msnii.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_65"
+  },
+  {
+    "id": "老色逼",
+    "name": "AV-老色逼资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://apilsbzy1.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://apilsbzy1.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_66"
+  },
+  {
+    "id": "色南国",
+    "name": "AV-色南国",
+    "nsfw": true,
+    "api": {
+      "root": "https://api.sexnguon.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://api.sexnguon.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_67"
+  },
+  {
+    "id": "色猫",
+    "name": "AV-色猫资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://api.maozyapi.com",
+      "path": "/inc/apijson_vod.php"
+    },
+    "status": true,
+    "logo": "https://api.maozyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_68"
+  },
+  {
+    "id": "辣椒",
+    "name": "AV-辣椒资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://apilj.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://apilj.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_69"
+  },
+  {
+    "id": "香奶儿",
+    "name": "AV-香奶儿资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.gdlsp.com",
+      "path": "/api/json.php"
+    },
+    "status": true,
+    "logo": "https://www.gdlsp.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_70"
+  },
+  {
+    "id": "鲨鱼",
+    "name": "AV-鲨鱼资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://shayuapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://shayuapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_71"
+  },
+  {
+    "id": "黄av",
+    "name": "AV-黄AV资源",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.pgxdy.com",
+      "path": "/api/json.php"
+    },
+    "status": true,
+    "logo": "https://www.pgxdy.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "api_72"
+  },
+  {
+    "id": "非凡影视new",
+    "name": "非凡影视new",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.ffzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "http://ffzy5.tv/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "ffzynew"
+  },
+  {
+    "id": "极速",
+    "name": "极速资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://jszyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "logo": "https://jszyapi.com/logo.png",
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "jisu"
+  },
+  {
+    "id": "魔爪",
+    "name": "魔爪资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://mozhuazy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "mozhua"
+  },
+  {
+    "id": "魔都",
+    "name": "魔都资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.mdzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "mdzy"
+  },
+  {
+    "id": "快播资源",
+    "name": "快播资源网站",
+    "nsfw": false,
+    "api": {
+      "root": "https://gayapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "kauiboziyuan"
+  },
+  {
+    "id": "杏吧",
+    "name": "杏吧资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://xingba111.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "xingbaziyuan"
+  },
+  {
+    "id": "量子",
+    "name": "量子资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.lziapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "liangziziyuan"
+  },
+  {
+    "id": "森林",
+    "name": "森林资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://slapibf.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "senlinziyuan"
+  },
+  {
+    "id": "爱短剧cc",
+    "name": "爱短剧.cc",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.aiduanju.cc",
+      "path": "/"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "aiduanjucc"
+  },
+  {
+    "id": "华为吧",
+    "name": "华为吧资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://huawei8.live",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "huaweiba"
+  },
+  {
+    "id": "淘片",
+    "name": "淘片资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://taopianapi.com",
+      "path": "/cjapi/sda/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "taopian"
+  },
+  {
+    "id": "红牛",
+    "name": "红牛资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.hongniuzy3.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "hongniuziyuan"
+  },
+  {
+    "id": "索尼闪电",
+    "name": "索尼-闪电资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://xsd.sdzyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "suonisandian"
+  },
+  {
+    "id": "鸭鸭",
+    "name": "鸭鸭资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.yayazy.net",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "yayaziyuan"
+  },
+  {
+    "id": "金鹰资源采集网",
+    "name": "金鹰资源采集网",
+    "nsfw": false,
+    "api": {
+      "root": "https://jyzyapi.com",
+      "path": "/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "jinyingziyuan"
+  },
+  {
+    "id": "蜂巢片库",
+    "name": "蜂巢片库",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.fczy888.me",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "fengchao"
+  },
+  {
+    "id": "金马资源网",
+    "name": "金马资源网",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.jmzy.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "jinmaziyuan2"
+  },
+  {
+    "id": "大地资源",
+    "name": "大地资源网络",
+    "nsfw": false,
+    "api": {
+      "root": "https://dadiapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "dadiziy"
+  },
+  {
+    "id": "黄色资源啊啊",
+    "name": "黄色资源啊啊",
+    "nsfw": true,
+    "api": {
+      "root": "https://hsckzy888.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "huangseziy"
+  },
+  {
+    "id": "小鸡",
+    "name": "小鸡资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.xiaojizy.live",
+      "path": "/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "xiaojiziy"
+  },
+  {
+    "id": "快车资源阿",
+    "name": "快车资源阿",
+    "nsfw": false,
+    "api": {
+      "root": "https://caiji.kuaichezy.org",
+      "path": "/api.php/provide"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "kauicheziyuan"
+  },
+  {
+    "id": "新浪资源阿",
+    "name": "新浪资源阿",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.xinlangapi.com",
+      "path": "/xinlangapi.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "xinlangaa"
+  },
+  {
+    "id": "辣椒资源黄黄",
+    "name": "辣椒资源黄黄",
+    "nsfw": false,
+    "api": {
+      "root": "https://apilj.com",
+      "path": "/api.php/provide"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "lajiaoziyu"
+  },
+  {
+    "id": "优质资源库1080zyk6com高清",
+    "name": "优质资源库1080zyk6.com高清",
+    "nsfw": false,
+    "api": {
+      "root": "https://api.yzzy-api.com",
+      "path": "/inc/ldg_api_all.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "youzhidianying"
+  },
+  {
+    "id": "iqiyi",
+    "name": "iqiyi资源",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.iqiyizyapi.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "iqiyi"
+  },
+  {
+    "id": "细胞采集黄色",
+    "name": "细胞采集黄色",
+    "nsfw": true,
+    "api": {
+      "root": "https://www.xxibaozyw.com",
+      "path": "/api.php/provide/vod"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "xibaocaiji"
+  },
+  {
+    "id": "七七影视",
+    "name": "七七影视",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.qiqidys.com",
+      "path": "/api.php/provide/vod/"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "qiqiqiqi"
+  },
+  {
+    "id": "影视工厂",
+    "name": "影视工厂",
+    "nsfw": false,
+    "api": {
+      "root": "https://cj.lziapi.com",
+      "path": "/api.php/provide/vod/"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "yingshigongchang"
+  },
+  {
+    "id": "饭团影视",
+    "name": "饭团影视",
+    "nsfw": false,
+    "api": {
+      "root": "https://www.fantuan.tv",
+      "path": "/api.php/provide/vod/"
+    },
+    "status": true,
+    "converted_at": 1758692726,
+    "version": "1.0",
+    "source": "MoonTV",
+    "original_key": "fantuanyingshi"
+  }
+]
