@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "magnetz",
+  "name": "Magnetz",
+  "enabled": true,
+  "baseUrl": "https://magnetz.eu",
+  "search": {
+    "method": "GET",
+    "url": "/api/magnets/search?query={query}&page={page}",
+    "responseType": "json",
+    "itemsPath": "data",
+    "totalPath": "meta.total",
+    "currentPagePath": "meta.current_page",
+    "lastPagePath": "meta.last_page"
+  },
+  "detail": {
+    "method": "GET",
+    "url": "/api/magnets/{sourceItemId}",
+    "responseType": "json",
+    "rootPath": "data",
+    "filesPath": "files"
+  },
+  "fields": {
+    "sourceItemId": "sqid",
+    "title": "name",
+    "infoHash": "info_hash",
+    "magnet": "magnet_link",
+    "size": "size",
+    "humanSize": "human_size",
+    "seeders": "seeders",
+    "leechers": "leechers",
+    "score": "score",
+    "health": "health",
+    "verified": "is_verified",
+    "largestFile": "largest_file",
+    "webUrl": "web_url",
+    "createdAt": "created_at"
+  },
+  "fileFields": {
+    "path": "path",
+    "size": "size",
+    "humanSize": "human_size"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cilimo",
+  "name": "Cilimo",
+  "enabled": true,
+  "baseUrl": "https://cilimo.com",
+  "search": {
+    "method": "GET",
+    "url": "/search/{query}/{page}",
+    "_url_comment": "{query} 是关键词，{page} 是从 1 开始的页码。",
+    "responseType": "html",
+    "_responseType_comment": "html 表示响应是网页源码；如果是 API，就写 json。",
+    "rootPattern": "<div class=\"result-list\">(.*?)<nav class=\"pager\">",
+    "_rootPattern_comment": "可选。先截取结果列表区域，减少 itemPattern 误匹配。",
+    "itemPattern": "<div class=\"item\">\\s*<a href=\"(?<sourceItemId>[^\"]+)\">(?<title>.*?)</a>\\s*<span class=\"hash\">(?<infoHash>[A-Fa-f0-9]{40})</span>\\s*<span class=\"size\">(?<humanSize>.*?)</span>\\s*<span class=\"seeders\">(?<seeders>\\d+)</span>\\s*</div>"
+  },
+  "detail": {
+    "_comment": "详情请求配置。用于补全标题、文件列表等信息。",
+    "method": "GET",
+    "url": "{sourceItemId}",
+    "_url_comment": "这里把搜索结果中的 sourceItemId 当作详情页地址使用。",
+    "responseType": "html",
+    "itemPattern": "<h1[^>]*>(?<title>.*?)</h1>",
+    "_itemPattern_comment": "详情页也需要 itemPattern；这里用它补全标题。",
+    "filePattern": "<li class=\"file\">\\s*<span class=\"path\">(?<path>.*?)</span>\\s*<span class=\"size\">(?<humanSize>.*?)</span>\\s*</li>"
+  },
+  "_fields_comment": "资源字段映射。右侧值对应 JSON 路径，或 HTML 正则命名捕获组名。",
+  "fields": {
+    "sourceItemId": "sourceItemId",
+    "title": "title",
+    "infoHash": "infoHash",
+    "humanSize": "humanSize",
+    "seeders": "seeders",
+    "webUrl": "sourceItemId"
+  },
+  "_fileFields_comment": "详情页文件列表字段映射。",
+  "fileFields": {
+    "path": "path",
+    "humanSize": "humanSize"
+  },
+  "_defaults_comment": "字段缺失时的默认值模板。常见用法是用 infoHash 生成 magnet。",
+  "defaults": {
+    "magnet": "magnet:?xt=urn:btih:{infoHashUpper}",
+    "webUrl": "{sourceItemId}"
+  }
+}

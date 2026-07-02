@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "btdig",
+  "name": "BTDig",
+  "enabled": true,
+  "baseUrl": "https://en.btdig.com",
+  "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+  },
+  "search": {
+    "method": "GET",
+    "url": "/search?order=0&q={query}&p={page0}",
+    "responseType": "html",
+    "pageSize": 10,
+    "itemPattern": "<div class=\"one_result\"[\\s\\S]*?<div class=\"torrent_name\"[\\s\\S]*?<a[^>]+href=\"(?<webUrl>https://en\\.btdig\\.com/(?<sourceItemId>[A-Fa-f0-9]{40})/[^\"]*)\"[^>]*>(?<title>[\\s\\S]*?)</a>[\\s\\S]*?<span class=\"torrent_files\"[^>]*>(?<health>\\d+)</span>\\s*files\\s*<span class=\"torrent_size\"[^>]*>(?<humanSize>[\\s\\S]*?)</span><span class=\"torrent_age\"[^>]*>(?<lastSeen>[\\s\\S]*?)</span>[\\s\\S]*?<div class=\"torrent_magnet\"[\\s\\S]*?<a href=\"(?<magnet>magnet:\\?xt=urn:btih:(?<infoHash>[A-Fa-f0-9]{40})[^\"]*)\"",
+    "totalPattern": "(\\d+)\\s+results found"
+  },
+  "detail": {
+    "method": "GET",
+    "url": "/{infoHashLower}",
+    "responseType": "html",
+    "itemPattern": "<title>(?<title>.*?) torrent</title>[\\s\\S]*?<meta name=\"description\" content=\"Size:\\s*(?<humanSize>.*?),\\s*Files:\\s*(?<health>\\d+),\\s*Age:\\s*(?<lastSeen>[^\"]*)\"",
+    "filePattern": "<div class=\"fa fa-file[^\"]*\"[^>]*>(?<path>.*?)</div><span[^>]*>(?<humanSize>.*?)</span>"
+  },
+  "fields": {
+    "sourceItemId": "sourceItemId",
+    "title": "title",
+    "infoHash": "infoHash",
+    "magnet": "magnet",
+    "humanSize": "humanSize",
+    "health": "health",
+    "webUrl": "webUrl",
+    "lastSeen": "lastSeen"
+  },
+  "fileFields": {
+    "path": "path",
+    "humanSize": "humanSize"
+  },
+  "defaults": {
+    "webUrl": "/{infoHashLower}",
+    "magnet": "magnet:?xt=urn:btih:{infoHashUpper}"
+  }
+}

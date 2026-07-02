@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "bt4g",
+  "name": "BT4G",
+  "enabled": true,
+  "baseUrl": "https://bt4gprx.com",
+  "capabilities": {
+    "requiresHumanVerification": true
+  },
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+  },
+  "search": {
+    "method": "GET",
+    "url": "/search?q={query}&p={page}",
+    "responseType": "html",
+    "pageSize": 15,
+    "itemPattern": "<div class=\"list-group-item result-item\">\\s*<h5 class=\"mb-1\">\\s*<a[^>]+title=\"(?<title>[^\"]*)\"\\s+href=\"/magnet/(?<sourceItemId>[^\"]+)\"[\\s\\S]*?</a>\\s*</h5>[\\s\\S]*?<ul>[\\s\\S]*?<li[^>]*>\\s*(?<largestFile>[\\s\\S]*?)&nbsp;\\s*<span>[^<]*</span>\\s*</li>[\\s\\S]*?</ul>[\\s\\S]*?Creation Time:&nbsp;(?<createdAt>\\d{4}-\\d{2}-\\d{2})[\\s\\S]*?Files:&nbsp;(?<health>\\d+)[\\s\\S]*?Total Size:\\s*<b[^>]*>(?<humanSize>[^<]+)</b>[\\s\\S]*?Seeders:\\s*<b[^>]*>(?<seeders>\\d+)</b>[\\s\\S]*?Leechers:\\s*<b[^>]*>(?<leechers>\\d+)</b>[\\s\\S]*?</p>\\s*</div>",
+    "totalPattern": "Found\\s*<span class=\"badge bg-primary\">(\\d+)</span>\\s*items"
+  },
+  "detail": {
+    "method": "GET",
+    "url": "/magnet/{sourceItemId}",
+    "responseType": "html",
+    "itemPattern": "<h3[^>]*>(?<title>.*?)</h3>[\\s\\S]*?<td>(?<createdAt>\\d{4}-\\d{2}-\\d{2})</td>\\s*<td>(?<humanSize>[^<]+)</td>\\s*<td[^>]*>(?<seeders>\\d+)</td>\\s*<td[^>]*>(?<leechers>\\d+)</td>[\\s\\S]*?/hash/(?<infoHash>[A-Fa-f0-9]{40})\\?name=",
+    "fileRootPattern": "<div class=\"card-header\">Files</div>\\s*<div class=\"card-body\">([\\s\\S]*?)</div>\\s*</div>",
+    "filePattern": "<li>\\s*(?<path>[\\s\\S]*?)\\s*<span class=\"text-end\">[\\s\\S]*?<b[^>]*>(?<humanSize>[^<]+)</b>[\\s\\S]*?</span>\\s*</li>"
+  },
+  "fields": {
+    "sourceItemId": "sourceItemId",
+    "title": "title",
+    "infoHash": "infoHash",
+    "humanSize": "humanSize",
+    "seeders": "seeders",
+    "leechers": "leechers",
+    "health": "health",
+    "largestFile": "largestFile",
+    "createdAt": "createdAt"
+  },
+  "fileFields": {
+    "path": "path",
+    "humanSize": "humanSize"
+  },
+  "defaults": {
+    "webUrl": "/magnet/{sourceItemId}",
+    "magnet": "magnet:?xt=urn:btih:{infoHashUpper}"
+  }
+}

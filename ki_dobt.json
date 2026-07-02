@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ki-dobt",
+  "name": "磁力多",
+  "enabled": true,
+  "baseUrl": "https://doc2.htmcdn.com:39988",
+  "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Referer": "https://ki.dobt.cc/",
+    "Cookie": "_gat=GA1.2.1234567890.1234567890"
+  },
+  "search": {
+    "method": "GET",
+    "url": "/search?word={query}&page={page}&host=ki.dobt.cc&v=1",
+    "responseType": "html",
+    "itemPattern": "<div class=\"ssbox\"><div class=\"title\"><h3><span>\\[(?<largestFile>[^\\]]*)\\]</span><a[^>]*href=\"/doc/(?<sourceItemId>[A-Fa-f0-9]{40})\"[^>]*>(?<title>.*?)</a></h3></div><div class=\"sbar\"><span><a[^>]*href=\"(?<magnet>magnet:\\?xt=urn:btih:(?<infoHash>[A-Fa-f0-9]{40})[^\"]*)\"[^>]*>\\[磁力链接\\]</a></span>\\s*<span>添加时间：<b>(?<createdAt>[^<]*)</b></span><span>大小：<b[^>]*>(?<humanSize>[^<]*)</b></span>\\s*<span>文件数：<b>(?<health>\\d+)</b></span>\\s*<span>热度：<b>(?<seeders>\\d+)</b></span></div></div>",
+    "totalPattern": "为您找到约<span class=\"orange\">(\\d+)</span>个磁力链接资源",
+    "lastPagePattern": "<div class=\"pager\"><span>共\\s*(\\d+)\\s*页</span>"
+  },
+  "detail": {
+    "method": "GET",
+    "url": "/doc/{sourceItemId}?host=ki.dobt.cc&v=1",
+    "responseType": "html",
+    "itemPattern": "<div class=\"bt_title\"><h1>(?<title>.*?)</h1></div>[\\s\\S]*?Hash值：<span[^>]+href=\"(?<magnet>magnet:\\?xt=urn:btih:(?<infoHash>[A-Fa-f0-9]{40})[^\"]*)\"[^>]*>.*?</span><br />\\s*文件大小：<span>(?<humanSize>[^<]*)</span>\\s*<br />文件数量：<span>(?<health>\\d+)</span>\\s*<br />\\s*已经下载：<span>(?<seeders>\\d+)</span>次<br />[\\s\\S]*?收录时间：<span>(?<createdAt>[^<]*)</span>",
+    "filePattern": "<li><span class=\"glyphicon [^\"]+\"></span>\\s*<span>(?<path>.*?)</span><span class=\"label label-success\">(?<humanSize>.*?)</span></li>"
+  },
+  "fields": {
+    "sourceItemId": "sourceItemId",
+    "title": "title",
+    "infoHash": "infoHash",
+    "magnet": "magnet",
+    "humanSize": "humanSize",
+    "seeders": "seeders",
+    "health": "health",
+    "largestFile": "largestFile",
+    "createdAt": "createdAt"
+  },
+  "fileFields": {
+    "path": "path",
+    "humanSize": "humanSize"
+  },
+  "defaults": {
+    "webUrl": "/doc/{sourceItemId}?host=ki.dobt.cc&v=1",
+    "magnet": "magnet:?xt=urn:btih:{infoHashUpper}"
+  }
+}

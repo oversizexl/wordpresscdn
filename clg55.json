@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clg55",
+  "name": "磁力狗 clg55",
+  "enabled": true,
+  "baseUrl": "https://clg55.top",
+  "headers": {
+    "User-Agent": "Mozilla/5.0",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"
+  },
+  "search": {
+    "method": "GET",
+    "url": "/search?word={queryBase64}&sort=time&p={page}",
+    "responseType": "html",
+    "rootPattern": "<ul id=\"Search_list_wrapper\">(.*?)<ul class=\"pagination\">",
+    "itemPattern": "<li>\\s*<div class=\"Search_title_wrapper\"\\s*>\\s*<div class=\"SearchListTitle_list_title\">\\s*<a[^>]+href=\"/information/(?<sourceItemId>[^\"]+)\"[^>]*>(?<title>.*?)</a>\\s*</div>\\s*</div>\\s*<div class=\"Search_list_info\">\\s*<span class=\"Search_result_type\">.*?</span>\\s*<em>文件大小：</em>(?<humanSize>.*?)<em>创建时间：</em>(?<createdAt>.*?)<em>文件格式：</em>(?<largestFile>.*?)</div>\\s*</li>",
+    "totalPattern": "找到<b>.*?</b>相关结果(\\d+)个",
+    "lastPagePattern": "p=(\\d+)\">尾页</a>"
+  },
+  "detail": {
+    "method": "GET",
+    "url": "/information/{sourceItemId}",
+    "responseType": "html",
+    "itemPattern": "<h1 class=\"Information_title\">(?<title>.*?)</h1>.*?<a href=\"(?<magnet>magnet:\\?xt=urn:btih:(?<infoHash>[A-Fa-f0-9]{40})[^\"]*)\".*?文件数目：<b>(?<health>\\d+)个文件</b><br/>\\s*文件大小：<b>(?<humanSize>.*?)</b><br/>\\s*收录时间：<b[^>]*>(?<createdAt>.*?)</b><br/>\\s*访问次数：<b[^>]*>(?<seeders>\\d+)</b>",
+    "filePattern": "<li><div class=\"File_list_info\">(?<path>.*?)<div class=\"File_btn\">(?<humanSize>.*?)</div></div></li>"
+  },
+  "fields": {
+    "sourceItemId": "sourceItemId",
+    "title": "title",
+    "infoHash": "infoHash",
+    "magnet": "magnet",
+    "humanSize": "humanSize",
+    "seeders": "seeders",
+    "health": "health",
+    "largestFile": "largestFile",
+    "createdAt": "createdAt"
+  },
+  "fileFields": {
+    "path": "path",
+    "humanSize": "humanSize"
+  },
+  "defaults": {
+    "webUrl": "/information/{sourceItemId}",
+    "magnet": "magnet:?xt=urn:btih:{infoHashUpper}"
+  }
+}
